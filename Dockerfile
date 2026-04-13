@@ -10,7 +10,6 @@ RUN apt-get update && \
     apt-get update && \
     apt-get install -y postgresql-client-18
 
-# 🔥 Switch back
 USER airflow
 
 # Install the Docker provider for Airflow
